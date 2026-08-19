@@ -57,12 +57,19 @@ object pepon {
 
 object rebeca {
   var aveActual = pepita
-
+  var cenasAveActual = 0
   method alimentar(alimento) {
     aveActual.comer(alimento)
+    cenasAveActual = cenasAveActual + 1
   }
 
   method asignarAve(unAve) {
     aveActual = unAve
+    cenasAveActual = 0
+  }
+
+  method cenas() {
+    return cenasAveActual
   }
 }
+
